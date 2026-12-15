@@ -54,7 +54,5 @@ A production-grade, 3-tier microservices platform on AWS Free Tier demonstrating
 ---
 
 <div align="center">
-
-*"I don't just monitor systems — I build systems that fix themselves."*
-
+Open for Work
 </div>
